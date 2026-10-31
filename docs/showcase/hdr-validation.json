@@ -1,0 +1,22 @@
+{
+  "frames": 2565,
+  "duration_seconds": 85.5,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "pixel_count": 5318784000,
+  "percent_above_75": 7.162746654122445,
+  "percent_above_90": 0.3648644314189108,
+  "pixels_above_100": 0,
+  "pixels_below_black": 12,
+  "min_Y": 60,
+  "max_Y": 881,
+  "first_frame_above_75_percent": 4.041763117283951,
+  "threshold_codes": {
+    "above_75": 722,
+    "above_90": 853,
+    "above_100": 941
+  },
+  "measurement": "Decoded native yuv420p10le Y plane, limited range (Y-64)/876; no gray conversion"
+}

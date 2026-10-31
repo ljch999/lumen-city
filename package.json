@@ -1,0 +1,22 @@
+{
+  "name": "lumen-city",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5292",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test test/city-*.test.js"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "vite": "8.1.5"
+  },
+  "description": "A playable modern high-tech 3D city built with Three.js",
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
