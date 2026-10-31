@@ -29,4 +29,7 @@
 - 导入文件保留原有格式；diff whitespace检查提示少数原有文末空行与第三方许可空格，不改写第三方许可正文。
 - GitHub仓库创建并推送，首轮Pages流水线成功：https://github.com/zuoge85/lumen-city/actions/runs/41218628667 。CI仅安装/构建/发布，未运行测试。
 - 公网验证发现人物资源67.2MB导致首次加载过慢，网页贴图优化至9.75MB（主角2.54MB）。直接内容比对确认163个非图片bufferView一致；相关人物14项回归通过。
-- 待优化版Pages上线和交互验证；展示视频附件上传进行中。
+- 优化版Pages发布成功：https://github.com/zuoge85/lumen-city/actions/runs/41219684779 ，线上地址 https://zuoge85.github.io/lumen-city/ 。
+- 优化后本地主角外观正常。公网HTML、JS、CSS、主角和多个行人返回200；直接HEAD确认主角/NPC为优化版体积。
+- 当前网络下公网下载极慢，贴图下载20秒只收到部分数据，浏览器导航和完整加载多次超时；没有据此声称已完成公网完整试玩。此项仍待网络条件允许后验证。
+- 版本发布页已公开：https://github.com/zuoge85/lumen-city/releases/tag/v1.0.0 。SDR展示片与亮度图已上传；HDR附件由同一后台上传进程继续传输。
