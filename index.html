@@ -1,1 +1,174 @@
-$(cat /tmp/index_new.html)
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a1825">
+  <meta name="description" content="漫步富豪贺思杰，探索一座面向未来的现代都市。">
+  <title>富豪贺思杰</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./src/city/city.css">
+</head>
+<body>
+  <main id="app" aria-label="富豪贺思杰三维漫游场景"></main>
+  <div id="loading" class="loading-screen" role="status"><span class="loading-pulse"></span>正在载入城市街区… <span id="load-percent">0%</span></div>
+
+  <header class="masthead" aria-label="富豪贺思杰">
+    <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="brand-wordmark"><strong>富豪</strong><span>贺思杰</span></div>
+    <div class="masthead-rule" aria-hidden="true"></div>
+    <span class="masthead-caption">一座正在发光的城市</span>
+    <div class="masthead-coordinate" aria-hidden="true"><span class="status-dot"></span> CITY / 01</div>
+  </header>
+
+  <section id="intro" class="intro" aria-labelledby="intro-title">
+    <div class="intro-kicker"><span class="kicker-line"></span> WELCOME TO THE CITY <span class="kicker-number">01 / 01</span></div>
+    <p class="intro-eyebrow">WELCOME TO 富豪贺思杰</p>
+    <h1 id="intro-title">走进<span>富豪贺思杰</span></h1>
+    <p class="intro-subtitle">富豪贺思杰 <span>·</span> 自由漫游</p>
+    <p class="intro-description">穿行于摩登街区与未来建筑之间，放慢脚步，发现这座城市的每一处细节。</p>
+    <button id="start" class="start-button" type="button" disabled><span>进入城市</span><span class="button-arrow" aria-hidden="true">↗</span></button>
+    <div class="intro-divider"></div>
+    <div class="control-overview desktop-controls" aria-label="键鼠操作说明">
+      <div><span class="control-label">移动</span><span class="control-value"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> <span class="control-or">或方向键</span></span></div>
+      <div><span class="control-label">环视</span><span class="control-value">移动鼠标，或按住 <kbd>I</kbd>↑ <kbd>J</kbd>← <kbd>K</kbd>↓ <kbd>L</kbd>→</span></div>
+      <div><span class="control-label">加速 / 慢速</span><span class="control-value"><kbd>Shift</kbd> 加速 · <kbd>Alt</kbd> 慢行或慢速飞行</span></div>
+      <div><span class="control-label">跳跃</span><span class="control-value">步行时按 <kbd>Space</kbd></span></div>
+      <div><span class="control-label">飞行</span><span class="control-value"><kbd>F</kbd> 切换 · <kbd>Space</kbd> / <kbd>C</kbd> 升降 · <kbd>H</kbd> 水平飞行 · 滚轮或 <kbd>−</kbd><kbd>=</kbd> 调速</span></div>
+      <div><span class="control-label">俯瞰</span><span class="control-value"><kbd>B</kbd> 俯瞰 / 恢复，适用于第三人称步行、驾驶、骑行和飞行</span></div>
+      <div><span class="control-label">自由观察</span><span class="control-value"><kbd>O</kbd> 切换独立镜头 · <kbd>G</kbd> 前往观察位置</span></div>
+      <div><span class="control-label">上下车 / 电梯</span><span class="control-value">靠近车辆或观景电梯后按 <kbd>E</kbd></span></div>
+      <div><span class="control-label">骑行</span><span class="control-value"><kbd>W</kbd> 前进 · <kbd>S</kbd> 刹车 / 倒车 · <kbd>A</kbd><kbd>D</kbd> 转向</span></div>
+      <div><span class="control-label">驾驶鸣笛</span><span class="control-value"><kbd>H</kbd> 鸣笛</span></div>
+      <div><span class="control-label">视角 / 地图 / 时间 / 天气 / 声音</span><span class="control-value"><kbd>V</kbd> 视角 · <kbd>[</kbd><kbd>]</kbd> 调距离 · <kbd>M</kbd> 地图 · <kbd>T</kbd> 时段 · <kbd>R</kbd> 降雨 · <kbd>U</kbd> 声音</span></div>
+    </div>
+    <div class="control-overview mobile-controls" aria-label="触屏操作说明">
+      <div><span class="control-label">移动</span><span class="control-value">左下摇杆</span></div>
+      <div><span class="control-label">跳跃</span><span class="control-value">步行时轻触跳跃按钮</span></div>
+      <div><span class="control-label">环视</span><span class="control-value">拖动画面</span></div>
+      <div><span class="control-label">距离 / 飞行速度</span><span class="control-value">双指调距离 · 飞行按钮调速</span></div>
+      <div><span class="control-label">俯瞰</span><span class="control-value">第三人称或飞行时轻触俯瞰按钮，再次轻触恢复</span></div>
+      <div><span class="control-label">自由观察</span><span class="control-value">轻触观察，再选择返回角色或前往观察位置</span></div>
+      <div><span class="control-label">上下车 / 电梯</span><span class="control-value">靠近车辆或观景电梯后轻触上下车按钮</span></div>
+    </div>
+    <p class="intro-note desktop-note">按 Esc 释放鼠标 · 点击画面重新环视 · 飞行第三人称 Shift + 滚轮调距离</p>
+    <p class="intro-note mobile-note">左下摇杆移动 · 拖动画面环视 · 双指调整</p>
+  </section>
+
+  <section id="hud" class="hud" hidden aria-label="漫游信息">
+    <div class="location-panel"><span class="location-indicator"></span><div><span id="street-location" class="location-label">CURRENT LOCATION</span><strong id="district">中央街区</strong><span id="mode-status" class="mode-status">步行 · 第三人称</span><span id="city-clock" class="city-clock">12:00 · 白天</span></div></div>
+    <div class="hud-controls">
+      <div class="mode-controls" aria-label="漫游控制">
+        <button id="view-toggle" type="button"><span>视角</span> <kbd>V</kbd></button>
+        <button id="fly-toggle" type="button"><span>飞行</span> <kbd>F</kbd></button>
+        <button id="observe-toggle" type="button" aria-pressed="false"><span>观察</span> <kbd>O</kbd></button>
+        <button id="observe-travel" type="button" aria-label="将角色移动到观察镜头附近" hidden>前往观察位置 <kbd>G</kbd></button>
+        <button id="flight-horizontal-toggle" type="button" aria-pressed="false" hidden>水平飞行 <kbd>H</kbd></button>
+        <button id="flight-overview-toggle" type="button" aria-pressed="false" hidden>俯瞰 <kbd>B</kbd></button>
+        <button id="drive-toggle" type="button"><span>上车</span> <kbd>E</kbd></button>
+        <button id="library-read" type="button" hidden>图鉴 <kbd>G</kbd></button>
+        <button id="map-toggle" type="button">地图 <kbd>M</kbd></button>
+        <button id="time-toggle" type="button">时段 <kbd>T</kbd></button>
+        <button id="weather-toggle" type="button" aria-pressed="false">降雨 <kbd>R</kbd></button>
+        <button id="sound-toggle" type="button" aria-pressed="false" aria-label="开启环境声"><span>声音</span> <kbd>U</kbd></button>
+      </div>
+      <div id="navigation-status" class="navigation-status" hidden aria-label="目的地导航">
+        <span id="destination-arrow" class="destination-arrow" aria-hidden="true">↑</span>
+        <div><strong id="destination-name"></strong><span id="destination-distance"></span><small id="navigation-detail"></small></div>
+      </div>
+    </div>
+    <p id="flight-notice" class="flight-notice" role="status" hidden>附近没有安全的落脚位置</p>
+    <aside class="map-panel" aria-label="城市地图">
+      <div class="map-heading"><span>城市地图 <small>AREA MAP</small></span><span class="map-north">N ↑</span></div>
+      <canvas id="minimap" width="192" height="192" aria-label="附近街区和玩家位置"></canvas>
+      <div class="map-footer"><span><i></i> 当前位置</span><span>富豪 / 01</span></div>
+    </aside>
+    <div id="crosshair" class="crosshair" aria-hidden="true"><span></span></div>
+    <div class="hud-bottom"><span class="hud-live"><i></i> 自由漫游中</span><span class="hud-instructions">W A S D 移动 · Space 跳跃 · V 视角 · F 飞行 · E 上下车 · M 地图 · T 时段</span></div>
+  </section>
+
+  <section id="library-book" class="world-map library-book" role="dialog" aria-modal="true" aria-labelledby="library-book-title" hidden>
+    <div class="library-book-card">
+      <header class="world-map-header"><div><span>LUMEN LIBRARY / CITY ATLAS</span><h2 id="library-book-title">富豪贺思杰图鉴</h2></div><button id="library-close" type="button">合上 <kbd>G</kbd></button></header>
+      <p class="library-book-intro">从图书馆出发，挑一个方向探索城市。</p>
+      <div class="library-book-chapters">
+        <article><small>01 / CULTURE</small><h3>城市的光与创意</h3><p>到光场艺术馆体验光的变化，再去星联科技体验馆看看未来城市展品。</p></article>
+        <article><small>02 / OPEN AIR</small><h3>水岸与森林</h3><p>沿滨海长廊看海，或到西山森林的观景亭寻找一片安静的绿意。</p></article>
+        <article><small>03 / GETTING AROUND</small><h3>选择下一站</h3><p>打开地图，在地点列表中选择入口，可设为目的地或直接前往。书可以随身携带，回图书馆借还机归还。</p></article>
+      </div>
+      <p class="library-book-note">本次漫游有效 · 刷新页面后借阅状态会重置</p>
+    </div>
+  </section>
+
+  <section id="canopy-reader" class="world-map canopy-reader" role="dialog" aria-modal="true" aria-labelledby="canopy-reader-title" aria-describedby="canopy-reader-description" hidden>
+    <div class="canopy-reader-card">
+      <header class="world-map-header"><div><span>CANOPY BOOKS / READING TABLE</span><h2 id="canopy-reader-title">书桌上的城市</h2></div><button id="canopy-reader-close" type="button">合上返回 <kbd>Esc</kbd></button></header>
+      <p id="canopy-reader-description" class="canopy-reader-intro">挑一本翻开：四篇为富豪贺思杰创作的虚构短文，仅供店内阅读。</p>
+      <nav class="canopy-book-list" aria-label="选择书籍">
+        <button type="button" data-canopy-selection="0" aria-controls="canopy-page-form" aria-pressed="true"><small>01</small> FORM / SPACE</button>
+        <button type="button" data-canopy-selection="1" aria-controls="canopy-page-rain" aria-pressed="false"><small>02</small> AFTER RAIN</button>
+        <button type="button" data-canopy-selection="2" aria-controls="canopy-page-city" aria-pressed="false"><small>03</small> 富豪贺思杰</button>
+        <button type="button" data-canopy-selection="3" aria-controls="canopy-page-green" aria-pressed="false"><small>04</small> GREEN LINES</button>
+      </nav>
+      <div class="canopy-pages" aria-live="polite">
+        <article id="canopy-page-form" data-canopy-page="0"><small>FORM / SPACE · 城市随笔</small><h3>留给天空的空隙</h3><p>一座城的高度，不只写在楼顶。站在高塔下抬头，玻璃把云切成几块；退到街角，塔又让出了天空。建筑之间的距离，让人知道自己走到了哪里。</p><p>电梯向上，街道慢慢变成线。回到地面时，那些线又恢复成门、窗和可以停下来的地方。</p></article>
+        <article id="canopy-page-rain" data-canopy-page="1" hidden><small>AFTER RAIN · 街头短篇</small><h3>等一场雨走远</h3><p>雨落下来时，她在书店门口停了一会儿。街上的脚步声被水声盖住，招牌的颜色在潮湿的路面上变得柔和。</p><p>等雨势小了，她没有急着赶路。她记住了这一段安静的街景，打算下次带朋友来，从书桌旁选一本书，再一起走向水边。</p></article>
+        <article id="canopy-page-city" data-canopy-page="2" hidden><small>富豪贺思杰 · 一日札记</small><h3>把城市走成一条线</h3><p>早晨从中央街区出发，先到书店翻几页，再沿着道路去艺术馆。午后的光落在建筑立面上，同一条街忽然有了不同的颜色。</p><p>地图上的标记只是开始。真正让人记住路线的，也许是转角的树、远处驶来的车，或是回头时看见的那座塔。</p></article>
+        <article id="canopy-page-green" data-canopy-page="3" hidden><small>GREEN LINES · 城市观察</small><h3>一条绿色的路</h3><p>从街边的树荫走到公园，再往森林方向望去，绿色并不总是整齐的一片。它穿过城市的边角，给匆忙的人留下几处可以放慢脚步的地方。</p><p>离开之前，她在地图上记下入口。下一次来，不必重复今天的路线；沿着另一条路，也能找到属于自己的风景。</p></article>
+      </div>
+      <p class="canopy-reader-note">原创虚构内容 · 选择书名切换 · 合上后继续漫游</p>
+    </div>
+  </section>
+
+  <div id="touch-controls" class="touch-controls" hidden>
+    <div id="joystick" class="joystick" aria-label="移动摇杆"><span class="joystick-axis"></span><span id="joystick-knob" class="joystick-knob"></span></div>
+    <div class="touch-hint" aria-hidden="true">拖动画面环视 <span>↗</span></div>
+    <button id="touch-jump" class="touch-jump" type="button" aria-label="跳跃">跳跃</button>
+    <button id="touch-horn" class="touch-horn" type="button" aria-label="鸣笛" hidden>鸣笛</button>
+    <div id="touch-altitude" class="touch-altitude" hidden>
+      <button id="touch-up" type="button" aria-label="上升">↑</button>
+      <button id="touch-down" type="button" aria-label="下降">↓</button>
+    </div>
+    <div id="touch-adjust" class="touch-adjust" hidden>
+      <button id="touch-adjust-less" type="button" aria-label="缩短镜头距离">−</button>
+      <output id="touch-adjust-value" aria-live="polite">距离 6.5 米</output>
+      <button id="touch-adjust-more" type="button" aria-label="拉远镜头距离">+</button>
+    </div>
+  </div>
+
+  <section id="world-map" class="world-map" hidden aria-label="城市全图">
+    <div class="world-map-card">
+      <div class="world-map-header"><div><span>EXPLORE THE CITY</span><h2>富豪贺思杰全图</h2></div><button id="close-map" type="button">关闭 <kbd>M</kbd></button></div>
+      <div class="map-toolbar" aria-label="地图缩放和定位">
+        <button id="map-zoom-out" type="button" aria-label="缩小地图">−</button>
+        <output id="map-zoom-level" aria-live="polite">1×</output>
+        <button id="map-zoom-in" type="button" aria-label="放大地图">+</button>
+        <button id="map-recenter" type="button">当前位置</button>
+        <button id="map-reset" type="button">全图</button>
+        <label class="map-place-search" for="map-search">搜索
+          <input id="map-search" type="search" autocomplete="off" placeholder="地标或街区" aria-describedby="map-search-result">
+        </label>
+        <label class="map-place-picker" for="map-place">地点
+          <select id="map-place"><option value="">选择地点</option></select>
+        </label>
+        <output id="map-search-result" aria-live="polite"></output>
+        <span>拖动地图 · 滚轮缩放 · 点击选点</span>
+      </div>
+      <canvas id="world-map-canvas" width="900" height="900" tabindex="0" aria-label="城市全图，拖动查看，双指缩放，点击或使用方向键选择目的地"></canvas>
+      <div class="world-map-footer"><span>● 当前位置　<span class="route-key">━</span> 规划路线　<span class="route-key">○</span> 路线端点　<span class="destination-key">◆</span> 目的地　<span class="bus-key">━</span> C1 公交　<span class="park-key">■</span> 公园　<span class="water-key">■</span> 水域</span><span>北 ↑</span></div>
+      <div class="map-destination">
+        <span id="map-selection">点击地图或使用方向键选点</span>
+        <div class="map-actions"><button id="map-mark" type="button" disabled>设为目的地</button><button id="map-travel" type="button" disabled>前往选点</button><button id="map-observe-above" type="button" disabled>从上方观察</button><button id="map-look-at" type="button" title="保持当前位置看向选点，按 H 可沿视向移动" disabled>镜头看向选点</button><button id="map-clear" type="button" disabled>清除目的地</button></div>
+      </div>
+    </div>
+  </section>
+
+  <div id="error" class="error-overlay" hidden role="alert">
+    <div class="error-card"><p>无法启动城市</p><h2>场景加载遇到问题</h2><pre id="error-message"></pre></div>
+  </div>
+  <audio id="city-traffic-audio" src="./city-audio/traffic.mp3" preload="none" hidden></audio>
+  <audio id="city-rain-audio" src="./city-audio/rain.mp3" preload="none" hidden></audio>
+  <audio id="city-orbit-audio" src="./city-audio/orbit-loop.wav" preload="none" hidden></audio>
+  <script type="module" src="./src/city/main.js"></script>
+</body>
+</html>
