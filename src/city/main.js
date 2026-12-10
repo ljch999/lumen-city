@@ -606,6 +606,14 @@ async function startCity() {
   reflectionRoom.dispose();
   pmrem.dispose();
   app.appendChild(renderer.domElement);
+  // 加载进度百分比
+  const loadPercent = document.getElementById("load-percent");
+  let progress = 0;
+  const progressTimer = setInterval(() => {
+    progress = Math.min(progress + Math.random() * 8 + 2, 92);
+    if (loadPercent) loadPercent.textContent = Math.floor(progress) + "%";
+  }, 180);
+
   await Promise.all([loadTreeModels(), loadUrbanLandmarks(), loadPlayerAvatarModel(), loadDetailedPedestrianModels()]);
 
   const city = createCity(scene);
@@ -639,6 +647,9 @@ async function startCity() {
   });
   element('start').disabled = false;
   element('loading').hidden = true;
+  clearInterval(progressTimer);
+  if (loadPercent) loadPercent.textContent = "100%";
+
 
   let lastTime = 0;
   function frame(time) {
