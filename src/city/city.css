@@ -164,20 +164,21 @@ kbd { display: inline-grid; place-items: center; min-width: 18px; height: 20px; 
 
 .touch-interact {
   position: absolute;
-  right: max(24px, env(safe-area-inset-right));
-  bottom: max(160px, env(safe-area-inset-bottom) + 70px);
-  width: 64px;
-  height: 64px;
-  border: 1px solid rgba(183,232,228,.55);
+  right: max(18px, env(safe-area-inset-right));
+  bottom: max(28px, env(safe-area-inset-bottom) + 8px);
+  width: 70px;
+  height: 70px;
+  border: 1px solid rgba(183,232,228,.7);
   border-radius: 50%;
   color: #e2f6f3;
-  background: rgba(10,35,45,.85);
+  background: rgba(10,35,45,.9);
   font: inherit;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 600;
   pointer-events: auto;
   touch-action: manipulation;
-  box-shadow: 0 4px 12px rgba(0,0,0,.3);
+  box-shadow: 0 4px 14px rgba(0,0,0,.4);
+  z-index: 5;
 }
 .touch-interact:active {
   background: rgba(40,96,98,.95);
@@ -251,20 +252,21 @@ kbd { display: inline-grid; place-items: center; min-width: 18px; height: 20px; 
   
 .touch-interact {
   position: absolute;
-  right: max(24px, env(safe-area-inset-right));
-  bottom: max(160px, env(safe-area-inset-bottom) + 70px);
-  width: 64px;
-  height: 64px;
-  border: 1px solid rgba(183,232,228,.55);
+  right: max(18px, env(safe-area-inset-right));
+  bottom: max(28px, env(safe-area-inset-bottom) + 8px);
+  width: 70px;
+  height: 70px;
+  border: 1px solid rgba(183,232,228,.7);
   border-radius: 50%;
   color: #e2f6f3;
-  background: rgba(10,35,45,.85);
+  background: rgba(10,35,45,.9);
   font: inherit;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 600;
   pointer-events: auto;
   touch-action: manipulation;
-  box-shadow: 0 4px 12px rgba(0,0,0,.3);
+  box-shadow: 0 4px 14px rgba(0,0,0,.4);
+  z-index: 5;
 }
 .touch-interact:active {
   background: rgba(40,96,98,.95);
