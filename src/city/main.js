@@ -467,6 +467,8 @@ function connectInterface(controls, map, city, sound, camera) {
   flightOverviewButton.addEventListener('click', () => controls.toggleFlightOverview());
   viewButton.addEventListener('click', () => controls.toggleView());
   driveButton.addEventListener('click', () => controls.toggleDrive());
+  const touchInteract = document.getElementById('touch-interact');
+  if (touchInteract) touchInteract.addEventListener('click', () => controls.toggleDrive());
   libraryButton.addEventListener('click', toggleLibraryBook);
   element('library-close').addEventListener('click', toggleLibraryBook);
   timeButton.addEventListener('click', () => city.advanceTime());
