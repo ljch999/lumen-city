@@ -38,6 +38,16 @@ function compassDirection(dx, dz) {
 const BUS_STOP_NAMES = { 'NORTH EAST': '北城东站', 'CENTRAL EAST': '中央东区', 'RIVER SOUTH': '河南区', '线路终点': '线路终点' };
 
 function connectInterface(controls, map, city, sound, camera) {
+  // Minimap click to enlarge/restore
+  const minimapPanel = document.getElementById("minimap-panel");
+  if (minimapPanel) {
+    minimapPanel.addEventListener("click", (e) => {
+      e.stopPropagation();
+      minimapPanel.classList.toggle("enlarged");
+    });
+  }
+
+
   const mapOverlay = element('world-map');
   const mapButton = element('map-toggle');
   const flyButton = element('fly-toggle');
