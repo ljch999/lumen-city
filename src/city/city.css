@@ -249,3 +249,73 @@ kbd { display: inline-grid; place-items: center; min-width: 18px; height: 20px; 
   .map-toolbar span { display: none; }
   .world-map-card { width: min(92vw, calc(100dvh - 195px)); }
 }
+
+/* Custom UI overrides for 富豪贺思杰 */
+.map-panel {
+  top: max(8px, env(safe-area-inset-top)) !important;
+  right: max(8px, env(safe-area-inset-right)) !important;
+  transition: width 0.25s ease, height 0.25s ease, top 0.25s, right 0.25s;
+  z-index: 10;
+  pointer-events: auto;
+}
+.map-panel.enlarged {
+  width: min(70vw, 420px) !important;
+  top: 50% !important;
+  right: 50% !important;
+  transform: translate(50%, -50%);
+  padding: 16px;
+}
+.map-panel.enlarged #minimap {
+  width: 100%;
+  height: auto;
+}
+
+/* Hide most control buttons, keep only first-person */
+.mode-controls button:not(#view-toggle) {
+  display: none !important;
+}
+.hud-controls {
+  pointer-events: none;
+}
+#view-toggle.fp-button {
+  position: fixed !important;
+  right: max(24px, env(safe-area-inset-right)) !important;
+  bottom: max(140px, calc(env(safe-area-inset-bottom) + 100px)) !important;
+  z-index: 20;
+  pointer-events: auto;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  font-size: 12px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(10, 35, 45, 0.85);
+  border: 1px solid rgba(183, 232, 228, 0.6);
+  color: #e2f6f3;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+#view-toggle.fp-button span {
+  font-size: 11px;
+  letter-spacing: 0.02em;
+}
+
+/* Mobile adjustments */
+@media (max-width: 700px) {
+  .map-panel {
+    width: 120px !important;
+    top: max(6px, env(safe-area-inset-top)) !important;
+    right: max(6px, env(safe-area-inset-right)) !important;
+    padding: 6px;
+  }
+  .map-panel.enlarged {
+    width: min(80vw, 360px) !important;
+  }
+  #view-toggle.fp-button {
+    right: max(16px, env(safe-area-inset-right)) !important;
+    bottom: max(120px, calc(env(safe-area-inset-bottom) + 80px)) !important;
+    width: 56px;
+    height: 56px;
+  }
+}
