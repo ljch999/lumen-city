@@ -161,6 +161,28 @@ kbd { display: inline-grid; place-items: center; min-width: 18px; height: 20px; 
 .touch-altitude button { width: 48px; height: 48px; border-radius: 50%; font-size: 21px; touch-action: none; }
 .touch-jump, .touch-horn { position: absolute; right: max(24px, env(safe-area-inset-right)); bottom: max(90px, env(safe-area-inset-bottom)); width: 54px; height: 54px; border: 1px solid rgba(183,232,228,.55); border-radius: 50%; color: #e2f6f3; background: rgba(10,35,45,.78); font: inherit; font-size: 12px; pointer-events: auto; touch-action: manipulation; }
 .touch-jump:focus-visible, .touch-horn:focus-visible { outline: 2px solid #a2fff1; outline-offset: 2px; }
+
+.touch-interact {
+  position: absolute;
+  right: max(24px, env(safe-area-inset-right));
+  bottom: max(160px, env(safe-area-inset-bottom) + 70px);
+  width: 64px;
+  height: 64px;
+  border: 1px solid rgba(183,232,228,.55);
+  border-radius: 50%;
+  color: #e2f6f3;
+  background: rgba(10,35,45,.85);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  pointer-events: auto;
+  touch-action: manipulation;
+  box-shadow: 0 4px 12px rgba(0,0,0,.3);
+}
+.touch-interact:active {
+  background: rgba(40,96,98,.95);
+  transform: scale(0.95);
+}
 .touch-adjust { position: absolute; left: max(148px, calc(env(safe-area-inset-left) + 138px)); bottom: max(25px, calc(env(safe-area-inset-bottom) + 5px)); display: flex; align-items: center; gap: 4px; pointer-events: auto; }
 .touch-adjust button { width: 44px; height: 44px; padding: 0; border-radius: 50%; font-size: 20px; touch-action: manipulation; }
 .touch-adjust output { min-width: 69px; padding: 5px 3px; color: #e3f6f6; background: rgba(10,35,45,.72); font-size: 10px; text-align: center; white-space: nowrap; }
@@ -226,7 +248,29 @@ kbd { display: inline-grid; place-items: center; min-width: 18px; height: 20px; 
   .mode-status { line-height: 1.35; }
   .hud-controls { top: max(165px, calc(env(safe-area-inset-top) + 145px)); }
   .joystick { left: max(15px, env(safe-area-inset-left)); width: 94px; height: 94px; }
-  .touch-adjust { left: auto; right: max(12px, env(safe-area-inset-right)); }
+  
+.touch-interact {
+  position: absolute;
+  right: max(24px, env(safe-area-inset-right));
+  bottom: max(160px, env(safe-area-inset-bottom) + 70px);
+  width: 64px;
+  height: 64px;
+  border: 1px solid rgba(183,232,228,.55);
+  border-radius: 50%;
+  color: #e2f6f3;
+  background: rgba(10,35,45,.85);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  pointer-events: auto;
+  touch-action: manipulation;
+  box-shadow: 0 4px 12px rgba(0,0,0,.3);
+}
+.touch-interact:active {
+  background: rgba(40,96,98,.95);
+  transform: scale(0.95);
+}
+.touch-adjust { left: auto; right: max(12px, env(safe-area-inset-right)); }
   .touch-adjust output { min-width: 59px; font-size: 9px; }
 }
 
