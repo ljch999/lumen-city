@@ -59,7 +59,7 @@
     <div class="location-panel"><span class="location-indicator"></span><div><span id="street-location" class="location-label">CURRENT LOCATION</span><strong id="district">中央街区</strong><span id="mode-status" class="mode-status">步行 · 第三人称</span><span id="city-clock" class="city-clock">12:00 · 白天</span></div></div>
     <div class="hud-controls">
       <div class="mode-controls" aria-label="漫游控制">
-        <button id="view-toggle" type="button"><span>视角</span> <kbd>V</kbd></button>
+        <button id="view-toggle" type="button" class="fp-button"><span>第一人称</span></button>
         <button id="fly-toggle" type="button"><span>飞行</span> <kbd>F</kbd></button>
         <button id="observe-toggle" type="button" aria-pressed="false"><span>观察</span> <kbd>O</kbd></button>
         <button id="observe-travel" type="button" aria-label="将角色移动到观察镜头附近" hidden>前往观察位置 <kbd>G</kbd></button>
@@ -78,7 +78,7 @@
       </div>
     </div>
     <p id="flight-notice" class="flight-notice" role="status" hidden>附近没有安全的落脚位置</p>
-    <aside class="map-panel" aria-label="城市地图">
+    <aside class="map-panel" aria-label="城市地图" id="minimap-panel" style="cursor:pointer;">
       <div class="map-heading"><span>城市地图 <small>AREA MAP</small></span><span class="map-north">N ↑</span></div>
       <canvas id="minimap" width="192" height="192" aria-label="附近街区和玩家位置"></canvas>
       <div class="map-footer"><span><i></i> 当前位置</span><span>富豪 / 01</span></div>
